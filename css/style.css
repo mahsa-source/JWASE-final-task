@@ -111,6 +111,7 @@ div select {
   background-color: var(--bc-color);
   height: 3.8rem;
   display: block;
+  padding-right: var(--spacing-sm);
 }
 
 div select{
